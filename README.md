@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Vehicle Management
 
 Fleetwise is a professional fleet operations workspace for vehicle owners, logistics teams, and fleet administrators.
@@ -60,3 +61,6 @@ The API runs on `http://localhost:8080`.
 6. Reports, exports, notifications, and optional GPS adapter
 
 GPS and AI stay behind interfaces so they can be added without coupling the core fleet records to a provider.
+=======
+# Smart-Vehicle-Management
+>>>>>>> 2e9c331141a11d0c8c9a04bfaf42ec9d5567ae48
